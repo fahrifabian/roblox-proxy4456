@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/gamepasses.js": {
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    { "src": "/(.*)", "dest": "/api/gamepasses.js" }
+  ]
+}
